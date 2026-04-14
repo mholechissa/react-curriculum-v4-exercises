@@ -6,7 +6,10 @@ export default function StudentWork() {
   return (
     <div>
       {/* add JSX here */}
-      <p> Student output will go here </p>
+      <h1>About Me</h1>
+      <p>My name is Mekonnen.</p>
+      <p>I am learning React and becoming a full stack developer.</p>
+      <p>I enjoy coding, serving my community,and building projects.</p>
     </div>
   );
 }
