@@ -27,3 +27,9 @@ export default function BugMutatedState() {
 
 // Explanation:
 // (Write your explanation here)
+
+// Explanation:
+// The issue was caused by directly mutating the state using count++.
+// In React, state should never be modified directly.
+// Instead, we should use the setter function (setCount) to update the state.
+// Using setCount with a function ensures we always get the latest state value.
