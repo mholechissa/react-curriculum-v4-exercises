@@ -14,3 +14,7 @@ export default function FindCorrectHook() {
     </div>
   );
 }
+// useRef is used to directly access a DOM element.
+// We attach the ref to the input element and then call .focus()
+// on that element when the button is clicked.
+// This allows us to imperatively control the DOM.

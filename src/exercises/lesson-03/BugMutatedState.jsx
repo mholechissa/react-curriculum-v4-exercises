@@ -13,7 +13,6 @@ export default function BugMutatedState() {
   const [count, setCount] = useState(0);
 
   function handleAdd() {
-    count++;
     setCount((prev) => prev + 1);
   }
 

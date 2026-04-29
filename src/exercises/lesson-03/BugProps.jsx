@@ -31,3 +31,8 @@ export default function BugProps({ name = 'friend' }) {
 
 // Explanation:
 // (Write your explanation here)
+
+// Explanation:
+// The issue was caused by storing a value that React could not track properly.
+// The fix was to use useState for the message and update it by calling setMessage().
+// This allows React to detect the change and re-render the component.

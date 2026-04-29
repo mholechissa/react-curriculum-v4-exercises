@@ -7,17 +7,16 @@ export default function BugStrictMode() {
   const [count, setCount] = useState(0);
 
   useEffect(() => {
-    setInterval(() => {
-      setCount((c) => c + 1);
+    const intervalId = setInterval(() => {
+      setCount((prev) => prev + 1);
     }, 1000);
+
+    return () => {
+      clearInterval(intervalId);
+    };
   }, []);
 
-  return (
-    <div>
-      <h2>StrictMode Timer Bug</h2>
-      <p>Count: {count}</p>
-    </div>
-  );
+  return <p>Count: {count}</p>;
 }
 
 // Write your explanation of how StrictMode helps us catch this bug
