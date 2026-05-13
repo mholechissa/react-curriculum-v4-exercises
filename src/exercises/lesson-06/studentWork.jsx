@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 
+import TaskItem from '../../components/TaskItem';
 export default function StudentWork() {
   const [tasks, setTasks] = useState([]);
   const [filter, setFilter] = useState('all');
@@ -48,9 +49,7 @@ export default function StudentWork() {
       {/* #5: Inline list rendering */}
       <ul>
         {visibleTasks.map((task) => (
-          <li key={task.id}>
-            {task.title} {task.completed ? '✅' : '⏳'}
-          </li>
+          <TaskItem key={task.id} task={task} />
         ))}
       </ul>
     </div>
